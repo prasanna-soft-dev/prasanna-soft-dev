@@ -46,11 +46,11 @@ Have an interesting idea, want to collaborate on a project, discuss problem-solv
 
 ### Backend & Database
 
-[![My Skills](https://skillicons.dev/icons?i=spring,nodejs,mysql,postgres,redis&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=spring,mysql,postgres,redis&theme=dark)](https://skillicons.dev)
 
 ### Tools & Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=kafka,docker,git,github,postman,idea,vscode&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=kafka,docker,redis,git,github,postman,idea,vscode,obsidian,replit&theme=dark)](https://skillicons.dev)
 
 ---
 
