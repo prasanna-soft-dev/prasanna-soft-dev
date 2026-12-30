@@ -1,16 +1,37 @@
-## Hi there 👋
+## 🛠️ Tech Stack
 
-<!--
-**prasanna-soft-dev/prasanna-soft-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Languages
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Frontend
+
+
+
+### Backend & Database
+
+
+
+### Tools & Technologies
+
+
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=prasanna-soft-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=prasanna-soft-dev\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=prasanna-soft-dev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=prasanna-soft-dev\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prasanna-soft-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=prasanna-soft-dev\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" /> \</p>
+
+---
+
+## 📈 Contribution Graph
+
+\<p align="center">
+&#x20; \<img src="[https://ghchart.rshah.org/4078c0/prasanna-soft-dev](https://ghchart.rshah.org/4078c0/prasanna-soft-dev)" width="100%" />
+\</p>
+
+---
+
+\<p align="center">   \<i>Building, learning and growing — one commit at a time.\</i> \</p>
